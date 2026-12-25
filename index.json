@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "claude_blender",
+      "name": "Claude Code in Blender",
+      "tagline": "Claude Code chat inside Blender, one session per Blender file",
+      "version": "1.1.0",
+      "type": "add-on",
+      "maintainer": "bone",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.0.0",
+      "permissions": {
+        "network": "Runs the Claude Code CLI, which connects to Anthropic",
+        "files": "Claude Code works in the .blend folder; saves recovery copies"
+      },
+      "tags": [
+        "User Interface",
+        "Development"
+      ],
+      "archive_url": "./claude_blender-1.1.0.zip",
+      "archive_size": 98801,
+      "archive_hash": "sha256:d32006ca8cf5295fee5238eb3cb711ecc014fecc1527ad02f70767405166a502"
+    }
+  ]
+}
