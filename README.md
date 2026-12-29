@@ -56,7 +56,9 @@ Không thấy bản mới? Bấm mũi tên ở góc trên bên phải của **Ge
 |---|---|
 | Không tìm thấy addon trong Get Extensions | Kiểm tra **Allow Online Access** đã bật và địa chỉ đã dán đúng, rồi chọn **Refresh Remote**. |
 | Báo không tìm thấy Claude Code | Cài Claude Code rồi mở lại Blender. Nếu vẫn báo, chỉ đường dẫn tới `claude.exe` trong Preferences của addon. |
-| Không thấy model mới | Cập nhật Claude Code (chạy `claude update`), rồi chọn **Refresh Model List** trong menu model. |
+| Không thấy model mới (ví dụ Opus 5.6) | Claude Code trên máy đang cũ. Mở PowerShell, chạy `claude update`; nếu dùng extension trong VS Code thì cập nhật extension. Sau đó khởi động lại Blender. |
+| Vẫn không thấy sau khi cập nhật | Trong Preferences của addon, xóa trống ô **Claude Code Executable** để addon tự chọn bản mới nhất. |
+| "Fast mode unavailable" | Chỉ là chế độ trả lời nhanh không dùng được, không ảnh hưởng tới việc chọn model. |
 | Kẹt ở "Waiting" | Claude đang chờ một thao tác dở trong Blender. Làm xong hoặc nhấn **Esc**, hoặc bấm **Run now** trên khung chat. |
 | Không gõ được tiếng Việt | Dùng UniKey, EVKey hoặc OpenKey. Bộ gõ Telex có sẵn của Windows 11 chưa được hỗ trợ. |
 
